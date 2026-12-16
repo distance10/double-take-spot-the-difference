@@ -1,0 +1,6 @@
+[
+  { "name": "1-harbor.png", "query": "?shot=harbor" },
+  { "name": "2-cabin.png", "query": "?shot=cabin" },
+  { "name": "3-market.png", "query": "?shot=market" },
+  { "name": "4-win.png", "query": "?shot=win" }
+]
